@@ -1,0 +1,39 @@
+# depslib dependency file v1.0
+1796658218 source:d:\latihan\semester 3\strukdat\tubes std\bst.cpp
+	"bst.h"
+	"mll.h"
+
+1796656887 d:\latihan\semester 3\strukdat\tubes std\bst.h
+	<iostream>
+	<string>
+
+1796656946 d:\latihan\semester 3\strukdat\tubes std\mll.h
+	<iostream>
+	<string>
+
+1796658218 source:d:\latihan\semester 3\strukdat\tubes std\main.cpp
+	"mll.h"
+	"bst.h"
+
+1796658218 source:d:\latihan\semester 3\strukdat\tubes std\mll.cpp
+	"mll.h"
+
+1796658218 source:c:\users\admin-pc\downloads\tubesstd1\bst.cpp
+	"bst.h"
+	"mll.h"
+
+1796656887 c:\users\admin-pc\downloads\tubesstd1\bst.h
+	<iostream>
+	<string>
+
+1796656946 c:\users\admin-pc\downloads\tubesstd1\mll.h
+	<iostream>
+	<string>
+
+1796658218 source:c:\users\admin-pc\downloads\tubesstd1\main.cpp
+	"mll.h"
+	"bst.h"
+
+1796658218 source:c:\users\admin-pc\downloads\tubesstd1\mll.cpp
+	"mll.h"
+
